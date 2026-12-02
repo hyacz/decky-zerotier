@@ -1,6 +1,6 @@
 {
   "name": "decky-zerotier",
-  "version": "0.3.2",
+  "version": "0.3.3",
   "description": "A Decky plugin for Zerotier.",
   "type": "module",
   "remote_binary": [{
@@ -27,9 +27,9 @@
   "author": "Hyacz <hyacz@foxmail.com>",
   "license": "BSD-3-Clause",
   "bugs": {
-    "url": "https://github.com/hyacz/deck-zerotier/issues"
+    "url": "https://github.com/hyacz/decky-zerotier/issues"
   },
-  "homepage": "https://github.com/hyacz/deck-zerotier#readme",
+  "homepage": "https://github.com/hyacz/decky-zerotier#readme",
   "devDependencies": {
     "@decky/rollup": "^1.0.2",
     "@rollup/rollup-linux-x64-musl": "^4.68.9",
