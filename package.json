@@ -32,12 +32,12 @@
   "homepage": "https://github.com/hyacz/decky-zerotier#readme",
   "devDependencies": {
     "@decky/rollup": "^1.0.2",
-    "@rollup/rollup-linux-x64-musl": "^4.70.2",
-    "@types/react": "19.3.3",
+    "@rollup/rollup-linux-x64-musl": "^5.0.4",
+    "@types/react": "19.3.4",
     "@types/react-dom": "19.3.0",
     "@types/webpack": "^5.28.5",
-    "rollup": "^4.70.2",
-    "typescript": "^7.0.2"
+    "rollup": "^5.0.4",
+    "typescript": "^7.1.2"
   },
   "dependencies": {
     "@decky/api": "^1.2.0",
